@@ -1,6 +1,10 @@
+<div align="center">
+
 # Llama 2 from Scratch
 
 **A PyTorch study of decoder-only Transformers and token-by-token generation.**
+
+</div>
 
 > **Problem.** How does a decoder turn a prompt into its next token, and which work can it reuse as the sequence grows?
 >
@@ -8,7 +12,11 @@
 >
 > **Evidence.** RMSNorm, rotary embedding application, key/value head expansion, and the isolated top-p sampler passed small CPU checks. Full text generation remains unfinished.
 
+<div align="center">
+
 [Decoder design](#decoder-design) · [Try a component](#try-a-component) · [Repository guide](#repository-guide) · [Open work](#open-work)
+
+</div>
 
 ## Decoder design
 
